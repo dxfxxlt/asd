@@ -1,11 +1,11 @@
 interface Pressable {
     void activateEngine();
 }
-class Carwe {
+class Cars {
     private String model;
     private int year;
 
-    public Carwe(String model, int year) {
+    public Cars(String model, int year) {
         this.model = model;
         this.year = year;
     }
@@ -26,7 +26,7 @@ class Carwe {
 
 }
 void main() {
-    Carwe newCar = new Carwe("Toyota", 2025){};
+    Cars newCar = new Cars("Toyota", 2025){};
     Pressable pressable = () -> System.out.println("Двигатели запущены! Мы летим к звёздам!");
     pressable.activateEngine();
 }
